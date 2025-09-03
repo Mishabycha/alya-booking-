@@ -1,0 +1,14 @@
+{% include 'base.html' %}
+{% block title %}Інформація {{ house.name }}{% endblock %}
+{% block content %}
+<h2>>Назва: {{ house.name }}</a></h2>
+<h4>Країна: {{ house.country }}</h4>
+<h4>Адреса: {{ house.address }}</h4>
+<h4>Кількість людей: {{ house.people_count }}</h4>
+<h4>Площа: {{ house.square }}</h4>
+<h4>Ціна за день: {{ house.price_by_day }}</h4>
+<h4>Рейтинг: {{ house.rating }}</h4>
+<h4>Чи заброньований: {{ house.is_booked }}</h4>
+<p>Інформація про будинок: {{ house.info }}</p>
+<h4>Створено: {{ house.created_at|date:"d.m.Y H:i" }}</h4>
+{% endblock %}
